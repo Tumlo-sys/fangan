@@ -1,0 +1,21 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 本地缓存与临时文件
+*.log
+*.tmp
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+
+# 本地安装元数据（由 skill 市场在安装时生成，不入库）
+_skillhub_meta.json
+_icon.png
+
+# 发布脚本（本地工具，不入库）
+.publish/
