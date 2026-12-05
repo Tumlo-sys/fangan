@@ -1,0 +1,4 @@
+interface:
+  display_name: "方案"
+  short_description: "把新知或旧技能做成三十分钟训练，给出分步练习、独立验收和复测进阶"
+  default_prompt: "用 $fangan 帮我把要学的问题做成一个30分钟训练单元，从一道起点题开始。"
